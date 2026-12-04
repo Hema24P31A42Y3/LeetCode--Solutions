@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0064-minimum-path-sum) |
+| [0066-plus-one](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0066-plus-one) |
 ## Hash Table
 |  |
 | ------- |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0062-unique-paths) |
+| [0066-plus-one](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0066-plus-one) |
 ## Recursion
 |  |
 | ------- |
