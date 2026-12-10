@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0066-plus-one) |
 | [0068-text-justification](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0068-text-justification) |
 | [0085-maximal-rectangle](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0085-maximal-rectangle) |
+| [1480-running-sum-of-1d-array](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/1480-running-sum-of-1d-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -298,4 +299,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0070-climbing-stairs) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
