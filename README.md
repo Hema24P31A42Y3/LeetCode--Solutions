@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0074-search-a-2d-matrix) |
 | [0085-maximal-rectangle](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0085-maximal-rectangle) |
 | [1480-running-sum-of-1d-array](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/1480-running-sum-of-1d-array) |
+| [2057-smallest-index-with-equal-value](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/2057-smallest-index-with-equal-value) |
 ## Hash Table
 |  |
 | ------- |
