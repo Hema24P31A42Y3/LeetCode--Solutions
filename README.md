@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0085-maximal-rectangle) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/1480-running-sum-of-1d-array) |
+| [1672-richest-customer-wealth](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/1672-richest-customer-wealth) |
 | [2057-smallest-index-with-equal-value](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/2057-smallest-index-with-equal-value) |
 ## Hash Table
 |  |
@@ -275,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0074-search-a-2d-matrix) |
 | [0085-maximal-rectangle](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0085-maximal-rectangle) |
+| [1672-richest-customer-wealth](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/1672-richest-customer-wealth) |
 ## Algorithm X
 |  |
 | ------- |
