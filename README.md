@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/1672-richest-customer-wealth) |
+| [1929-concatenation-of-array](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/1929-concatenation-of-array) |
 | [2057-smallest-index-with-equal-value](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/2057-smallest-index-with-equal-value) |
 ## Hash Table
 |  |
@@ -300,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0059-spiral-matrix-ii) |
 | [0067-add-binary](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0067-add-binary) |
 | [0068-text-justification](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0068-text-justification) |
+| [1929-concatenation-of-array](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/1929-concatenation-of-array) |
 ## Quicksort
 |  |
 | ------- |
