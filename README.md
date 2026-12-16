@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0078-subsets) |
 | [0085-maximal-rectangle](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0085-maximal-rectangle) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/1480-running-sum-of-1d-array) |
@@ -220,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0052-n-queens-ii) |
+| [0078-subsets](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0078-subsets) |
 ## Stack
 |  |
 | ------- |
@@ -267,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0029-divide-two-integers](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0067-add-binary) |
+| [0078-subsets](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0078-subsets) |
 ## Matrix
 |  |
 | ------- |
