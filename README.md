@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0070-climbing-stairs) |
+| [0096-unique-binary-search-trees](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0096-unique-binary-search-trees) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/1512-number-of-good-pairs) |
 ## Recursion
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0072-edit-distance) |
 | [0085-maximal-rectangle](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0085-maximal-rectangle) |
+| [0096-unique-binary-search-trees](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0096-unique-binary-search-trees) |
 ## Manacher
 |  |
 | ------- |
@@ -337,4 +339,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1512-number-of-good-pairs](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/1512-number-of-good-pairs) |
+## Tree
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0096-unique-binary-search-trees) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0096-unique-binary-search-trees) |
+## Binary Tree
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0096-unique-binary-search-trees) |
 <!---LeetCode Topics End-->
