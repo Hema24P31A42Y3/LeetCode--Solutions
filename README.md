@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0078-subsets) |
 | [0085-maximal-rectangle](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0085-maximal-rectangle) |
+| [0189-rotate-array](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0189-rotate-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/1512-number-of-good-pairs) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0096-unique-binary-search-trees) |
+| [0189-rotate-array](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0189-rotate-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/1512-number-of-good-pairs) |
 ## Recursion
@@ -169,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0075-sort-colors) |
+| [0189-rotate-array](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0189-rotate-array) |
 ## Dynamic Programming
 |  |
 | ------- |
