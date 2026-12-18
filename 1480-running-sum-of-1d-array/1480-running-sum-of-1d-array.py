@@ -1,8 +1,8 @@
 class Solution(object):
     def runningSum(self, nums):
-        result =[]
-        total=0
-        for i in nums:
-            total += i
-            result.append(total)
-        return result
+       result = []
+       sum=0
+       for i in nums:
+           sum=sum+i
+           result.append(sum)
+       return result
