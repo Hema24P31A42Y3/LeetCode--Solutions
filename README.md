@@ -352,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0096-unique-binary-search-trees) |
+| [0100-same-tree](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0100-same-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -360,8 +361,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0096-unique-binary-search-trees) |
+| [0100-same-tree](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0100-same-tree) |
 ## Design
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0303-range-sum-query-immutable) |
+## Depth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0100-same-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0100-same-tree) |
 <!---LeetCode Topics End-->
