@@ -139,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0076-minimum-window-substring) |
 | [0091-decode-ways](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0091-decode-ways) |
 | [0093-restore-ip-addresses](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0093-restore-ip-addresses) |
+| [0151-reverse-words-in-a-string](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0151-reverse-words-in-a-string) |
 ## Sliding Window
 |  |
 | ------- |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0075-sort-colors) |
+| [0151-reverse-words-in-a-string](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0189-rotate-array](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0189-rotate-array) |
 ## Dynamic Programming
 |  |
