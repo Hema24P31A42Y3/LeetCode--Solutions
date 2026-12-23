@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0078-subsets) |
 | [0085-maximal-rectangle](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0085-maximal-rectangle) |
+| [0135-candy](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0135-candy) |
 | [0189-rotate-array](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0189-rotate-array) |
 | [0303-range-sum-query-immutable](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0303-range-sum-query-immutable) |
 | [0724-find-pivot-index](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0724-find-pivot-index) |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0011-container-with-most-water) |
 | [0045-jump-game-ii](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0055-jump-game) |
+| [0135-candy](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0135-candy) |
 ## Trie
 |  |
 | ------- |
