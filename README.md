@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0078-subsets) |
 | [0085-maximal-rectangle](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0085-maximal-rectangle) |
 | [0135-candy](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0135-candy) |
+| [0139-word-break](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0139-word-break) |
 | [0189-rotate-array](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0189-rotate-array) |
 | [0303-range-sum-query-immutable](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0303-range-sum-query-immutable) |
 | [0724-find-pivot-index](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0724-find-pivot-index) |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0076-minimum-window-substring) |
+| [0139-word-break](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0139-word-break) |
 | [1512-number-of-good-pairs](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/1512-number-of-good-pairs) |
 ## Linked List
 |  |
@@ -140,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0076-minimum-window-substring) |
 | [0091-decode-ways](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0091-decode-ways) |
 | [0093-restore-ip-addresses](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0093-restore-ip-addresses) |
+| [0139-word-break](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0151-reverse-words-in-a-string) |
 ## Sliding Window
 |  |
@@ -198,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0085-maximal-rectangle) |
 | [0091-decode-ways](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0091-decode-ways) |
 | [0096-unique-binary-search-trees](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0096-unique-binary-search-trees) |
+| [0139-word-break](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0139-word-break) |
 ## Manacher
 |  |
 | ------- |
@@ -213,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0014-longest-common-prefix) |
+| [0139-word-break](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0139-word-break) |
 ## Sorting
 |  |
 | ------- |
@@ -340,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0139-word-break) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -380,4 +386,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0100-same-tree) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
