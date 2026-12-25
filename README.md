@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0076-minimum-window-substring) |
+| [0127-word-ladder](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0127-word-ladder) |
 | [0139-word-break](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0139-word-break) |
 | [1512-number-of-good-pairs](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/1512-number-of-good-pairs) |
 ## Linked List
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0076-minimum-window-substring) |
 | [0091-decode-ways](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0091-decode-ways) |
 | [0093-restore-ip-addresses](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0093-restore-ip-addresses) |
+| [0127-word-ladder](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0127-word-ladder) |
 | [0139-word-break](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0151-reverse-words-in-a-string) |
 ## Sliding Window
@@ -386,8 +388,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0100-same-tree) |
+| [0127-word-ladder](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0127-word-ladder) |
 ## Brute-Force Search
 |  |
 | ------- |
 | [0139-word-break](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0139-word-break) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
