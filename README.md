@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0135-candy](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0135-candy) |
 | [0139-word-break](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0139-word-break) |
 | [0189-rotate-array](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0204-count-primes) |
 | [0303-range-sum-query-immutable](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0303-range-sum-query-immutable) |
 | [0724-find-pivot-index](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0724-find-pivot-index) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0096-unique-binary-search-trees) |
 | [0189-rotate-array](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0204-count-primes) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/1512-number-of-good-pairs) |
 ## Recursion
@@ -397,4 +399,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0127-word-ladder) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
