@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0135-candy](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0135-candy) |
 | [0139-word-break](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0139-word-break) |
 | [0189-rotate-array](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0189-rotate-array) |
+| [0200-number-of-islands](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0204-count-primes) |
 | [0303-range-sum-query-immutable](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0303-range-sum-query-immutable) |
 | [0724-find-pivot-index](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0724-find-pivot-index) |
@@ -307,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0074-search-a-2d-matrix) |
 | [0085-maximal-rectangle](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0085-maximal-rectangle) |
+| [0200-number-of-islands](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0200-number-of-islands) |
 | [1672-richest-customer-wealth](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/1672-richest-customer-wealth) |
 ## Algorithm X
 |  |
@@ -386,11 +388,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0100-same-tree) |
+| [0200-number-of-islands](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0200-number-of-islands) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0100-same-tree) |
 | [0127-word-ladder](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0127-word-ladder) |
+| [0200-number-of-islands](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0200-number-of-islands) |
 ## Brute-Force Search
 |  |
 | ------- |
@@ -419,4 +423,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0204-count-primes) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
