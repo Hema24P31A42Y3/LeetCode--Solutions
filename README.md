@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0024-swap-nodes-in-pairs](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0025-reverse-nodes-in-k-group) |
 | [0061-rotate-list](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0061-rotate-list) |
+| [0203-remove-linked-list-elements](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0203-remove-linked-list-elements) |
 ## Math
 |  |
 | ------- |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0024-swap-nodes-in-pairs](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0025-reverse-nodes-in-k-group) |
 | [0050-powx-n](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0050-powx-n) |
+| [0203-remove-linked-list-elements](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0203-remove-linked-list-elements) |
 ## String
 |  |
 | ------- |
