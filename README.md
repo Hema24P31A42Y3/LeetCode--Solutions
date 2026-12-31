@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0085-maximal-rectangle) |
 | [0135-candy](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0135-candy) |
 | [0139-word-break](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0140-word-break-ii) |
 | [0189-rotate-array](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0204-count-primes) |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0076-minimum-window-substring) |
 | [0127-word-ladder](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0127-word-ladder) |
 | [0139-word-break](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0140-word-break-ii) |
 | [1512-number-of-good-pairs](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/1512-number-of-good-pairs) |
 ## Linked List
 |  |
@@ -151,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0093-restore-ip-addresses](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0093-restore-ip-addresses) |
 | [0127-word-ladder](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0127-word-ladder) |
 | [0139-word-break](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0140-word-break-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0709-to-lower-case](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0709-to-lower-case) |
 ## Sliding Window
@@ -211,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0091-decode-ways](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0091-decode-ways) |
 | [0096-unique-binary-search-trees](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0096-unique-binary-search-trees) |
 | [0139-word-break](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0140-word-break-ii) |
 ## Manacher
 |  |
 | ------- |
@@ -227,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0014-longest-common-prefix) |
 | [0139-word-break](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0140-word-break-ii) |
 ## Sorting
 |  |
 | ------- |
@@ -251,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0052-n-queens-ii](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0052-n-queens-ii) |
 | [0078-subsets](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0078-subsets) |
 | [0093-restore-ip-addresses](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0093-restore-ip-addresses) |
+| [0140-word-break-ii](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0140-word-break-ii) |
 ## Stack
 |  |
 | ------- |
@@ -356,6 +362,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0140-word-break-ii) |
 ## Prefix Sum
 |  |
 | ------- |
