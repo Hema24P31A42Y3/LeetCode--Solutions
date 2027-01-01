@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0024-swap-nodes-in-pairs](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0025-reverse-nodes-in-k-group) |
 | [0061-rotate-list](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0061-rotate-list) |
+| [0148-sort-list](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0148-sort-list) |
 | [0203-remove-linked-list-elements](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0203-remove-linked-list-elements) |
 ## Math
 |  |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0023-merge-k-sorted-lists](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0023-merge-k-sorted-lists) |
 | [0053-maximum-subarray](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0053-maximum-subarray) |
+| [0148-sort-list](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0148-sort-list) |
 ## Two Pointers
 |  |
 | ------- |
@@ -192,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0075-sort-colors) |
+| [0148-sort-list](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0148-sort-list) |
 | [0151-reverse-words-in-a-string](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0189-rotate-array](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0189-rotate-array) |
 ## Dynamic Programming
@@ -242,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0075-sort-colors) |
+| [0148-sort-list](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0148-sort-list) |
 ## Backtracking
 |  |
 | ------- |
@@ -279,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0148-sort-list) |
 ## Tournament Sort
 |  |
 | ------- |
