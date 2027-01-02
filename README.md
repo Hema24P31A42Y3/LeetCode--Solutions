@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0204-count-primes) |
+| [0221-maximal-square](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0221-maximal-square) |
 | [0303-range-sum-query-immutable](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0303-range-sum-query-immutable) |
 | [0724-find-pivot-index](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0724-find-pivot-index) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -218,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0096-unique-binary-search-trees](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0096-unique-binary-search-trees) |
 | [0139-word-break](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0140-word-break-ii) |
+| [0221-maximal-square](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0221-maximal-square) |
 ## Manacher
 |  |
 | ------- |
@@ -324,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0074-search-a-2d-matrix) |
 | [0085-maximal-rectangle](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0085-maximal-rectangle) |
 | [0200-number-of-islands](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0200-number-of-islands) |
+| [0221-maximal-square](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/0221-maximal-square) |
 | [1672-richest-customer-wealth](https://github.com/Hema24P31A42Y3/LeetCode--Solutions/tree/master/1672-richest-customer-wealth) |
 ## Algorithm X
 |  |
